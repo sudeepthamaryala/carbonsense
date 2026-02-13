@@ -267,4 +267,5 @@ Emissions = Spend Amount × Industry Emission Factor
 
 For questions or support, consult the in-app documentation and framework requirements pages.
 #   c a r b o n s e n s e  
+ #   c a r b o n s e n s e  
  
